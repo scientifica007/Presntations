@@ -1,0 +1,526 @@
+{
+  "schema": 2,
+  "title": "من الهدف إلى الدليل",
+  "shots": [
+    {
+      "id": "intro",
+      "title": "الغاية",
+      "purpose": "سؤال قبل الإجابة",
+      "source": "مثال تصميمي؛ ليس نصًا رسميًا.",
+      "elements": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "كيف نتحقق من الاكتساب؟",
+          "box": [
+            100,
+            240,
+            1400,
+            210
+          ],
+          "size": 84,
+          "color": "accent"
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "نبحث عن دليل مناسب للهدف",
+          "box": [
+            100,
+            510,
+            1400,
+            170
+          ],
+          "size": 70,
+          "color": "ink"
+        }
+      ],
+      "cues": [
+        {
+          "show": [
+            "q"
+          ],
+          "note": "اطرح السؤال وانتظر.",
+          "id": "cue-001"
+        },
+        {
+          "show": [
+            "q",
+            "a"
+          ],
+          "note": "اربط الدليل بالهدف.",
+          "id": "cue-002"
+        }
+      ],
+      "before": [
+        [
+          "q",
+          "a"
+        ]
+      ],
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "مثال تصميمي؛ ليس نصًا رسميًا."
+      }
+    },
+    {
+      "id": "bridge",
+      "title": "مثال",
+      "purpose": "التمهيد قبل تغيير السياق",
+      "source": "مثال تصميمي؛ ليس نصًا رسميًا.",
+      "elements": [
+        {
+          "id": "b",
+          "type": "text",
+          "text": "مثال",
+          "box": [
+            100,
+            230,
+            1400,
+            260
+          ],
+          "size": 130,
+          "color": "accent"
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "بطاقة تكوينية افتراضية",
+          "box": [
+            100,
+            520,
+            1400,
+            150
+          ],
+          "size": 60,
+          "color": "ink"
+        }
+      ],
+      "cues": [
+        {
+          "show": [
+            "b"
+          ],
+          "note": "أعلن الانتقال إلى مثال.",
+          "id": "cue-001"
+        },
+        {
+          "show": [
+            "b",
+            "n"
+          ],
+          "note": "وضح أنه مثال اصطناعي.",
+          "id": "cue-002"
+        }
+      ],
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "مثال تصميمي؛ ليس نصًا رسميًا."
+      },
+      "context": "document-example",
+      "kind": "bridge"
+    },
+    {
+      "id": "doc",
+      "title": "من الوثيقة إلى المفهوم",
+      "purpose": "تكبير دلالي ثم استخراج تمثيل نصي",
+      "source": "مثال تصميمي؛ ليس نصًا رسميًا.",
+      "elements": [
+        {
+          "id": "page",
+          "type": "image",
+          "asset": "synthetic-card.png",
+          "alt": "بطاقة تكوينية فرنسية افتراضية",
+          "box": [
+            510,
+            65,
+            580,
+            700
+          ]
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "text": "وثيقة افتراضية",
+          "box": [
+            450,
+            775,
+            700,
+            70
+          ],
+          "size": 40,
+          "color": "muted"
+        },
+        {
+          "id": "word",
+          "type": "text",
+          "text": "المقارنة",
+          "box": [
+            150,
+            300,
+            1300,
+            220
+          ],
+          "size": 125,
+          "color": "accent"
+        },
+        {
+          "id": "context",
+          "type": "text",
+          "text": "مع تبرير الاختيار",
+          "box": [
+            200,
+            565,
+            1200,
+            130
+          ],
+          "size": 65,
+          "color": "ink"
+        }
+      ],
+      "cues": [
+        {
+          "show": [
+            "page",
+            "label"
+          ],
+          "note": "اعرض البطاقة الاصطناعية.",
+          "id": "cue-001"
+        },
+        {
+          "show": [
+            "page",
+            "label"
+          ],
+          "note": "اقترب من الهدف.",
+          "move": {
+            "page": {
+              "box": [
+                100,
+                85,
+                1400,
+                815
+              ],
+              "zoom": 1.8,
+              "focus": [
+                50,
+                30
+              ]
+            },
+            "label": {
+              "box": [
+                300,
+                0,
+                1000,
+                80
+              ]
+            }
+          },
+          "id": "cue-002",
+          "motion_reason": "الاقتراب من الوثيقة أو نقل المفهوم إلى مركز الانتباه"
+        },
+        {
+          "show": [
+            "word"
+          ],
+          "note": "استبدل الصورة بتمثيل عربي للمفهوم. ليست حركة فصل الحروف من الوثيقة.",
+          "move": {
+            "word": {
+              "box": [
+                400,
+                240,
+                800,
+                120
+              ],
+              "size": 75
+            }
+          },
+          "id": "cue-003",
+          "motion_reason": "الاقتراب من الوثيقة أو نقل المفهوم إلى مركز الانتباه"
+        },
+        {
+          "show": [
+            "word"
+          ],
+          "note": "انقل المفهوم نفسه إلى المركز بحركة دلالية.",
+          "id": "cue-004"
+        },
+        {
+          "show": [
+            "word",
+            "context"
+          ],
+          "note": "أظهر أن التبرير جزء من الأداء.",
+          "id": "cue-005"
+        }
+      ],
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "مثال تصميمي؛ ليس نصًا رسميًا."
+      },
+      "context": "document-example",
+      "kind": "document"
+    },
+    {
+      "id": "chain",
+      "title": "من الهدف إلى الدليل",
+      "purpose": "علاقة موجهة: المصدر ثم السهم ثم الوجهة",
+      "source": "مثال تصميمي؛ ليس نصًا رسميًا.",
+      "elements": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "كيف نترجم الهدف؟",
+          "box": [
+            100,
+            60,
+            1400,
+            150
+          ],
+          "size": 68,
+          "color": "accent"
+        },
+        {
+          "id": "goal",
+          "type": "text",
+          "text": "الهدف",
+          "box": [
+            1110,
+            320,
+            410,
+            170
+          ],
+          "size": 84,
+          "color": "ink"
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "box": [
+            980,
+            360,
+            120,
+            75
+          ],
+          "direction": "left",
+          "color": "accent",
+          "relation": {
+            "from": "goal",
+            "to": "act",
+            "feedback": false
+          }
+        },
+        {
+          "id": "act",
+          "type": "text",
+          "text": "النشاط",
+          "box": [
+            600,
+            320,
+            360,
+            170
+          ],
+          "size": 84,
+          "color": "ink"
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "box": [
+            445,
+            360,
+            120,
+            75
+          ],
+          "direction": "left",
+          "color": "accent",
+          "relation": {
+            "from": "act",
+            "to": "proof",
+            "feedback": false
+          }
+        },
+        {
+          "id": "proof",
+          "type": "text",
+          "text": "الدليل",
+          "box": [
+            70,
+            320,
+            360,
+            170
+          ],
+          "size": 84,
+          "color": "ink"
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "الحكم في ضوء المعايير",
+          "box": [
+            120,
+            660,
+            1360,
+            130
+          ],
+          "size": 68,
+          "color": "accent"
+        }
+      ],
+      "cues": [
+        {
+          "show": [
+            "q"
+          ],
+          "note": "اطرح السؤال.",
+          "id": "cue-001"
+        },
+        {
+          "show": [
+            "q",
+            "goal"
+          ],
+          "note": "ابدأ بالهدف.",
+          "id": "cue-002"
+        },
+        {
+          "show": [
+            "q",
+            "goal",
+            "a1"
+          ],
+          "note": "أظهر العلاقة قبل الوجهة.",
+          "id": "cue-003"
+        },
+        {
+          "show": [
+            "q",
+            "goal",
+            "a1",
+            "act"
+          ],
+          "note": "أظهر النشاط.",
+          "id": "cue-004"
+        },
+        {
+          "show": [
+            "q",
+            "goal",
+            "a1",
+            "act",
+            "a2"
+          ],
+          "note": "أظهر العلاقة الثانية.",
+          "id": "cue-005"
+        },
+        {
+          "show": [
+            "q",
+            "goal",
+            "a1",
+            "act",
+            "a2",
+            "proof"
+          ],
+          "note": "أظهر دليل الأداء.",
+          "id": "cue-006"
+        },
+        {
+          "show": [
+            "q",
+            "goal",
+            "a1",
+            "act",
+            "a2",
+            "proof",
+            "c"
+          ],
+          "note": "اربط الحكم بالمعايير.",
+          "id": "cue-007"
+        }
+      ],
+      "before": [
+        [
+          "q",
+          "goal"
+        ]
+      ],
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "مثال تصميمي؛ ليس نصًا رسميًا."
+      }
+    },
+    {
+      "id": "end",
+      "title": "الخلاصة",
+      "purpose": "استبدال العناصر المنتهية الوظيفة",
+      "source": "مثال تصميمي؛ ليس نصًا رسميًا.",
+      "elements": [
+        {
+          "id": "end",
+          "type": "text",
+          "text": "الهدف يقود التصميم",
+          "box": [
+            130,
+            250,
+            1340,
+            200
+          ],
+          "size": 100,
+          "color": "accent"
+        },
+        {
+          "id": "next",
+          "type": "text",
+          "text": "والدليل يضبط الحكم",
+          "box": [
+            130,
+            500,
+            1340,
+            170
+          ],
+          "size": 90,
+          "color": "ink"
+        }
+      ],
+      "cues": [
+        {
+          "show": [
+            "end"
+          ],
+          "note": "اختم بالفكرة الأولى.",
+          "id": "cue-001"
+        },
+        {
+          "show": [
+            "end",
+            "next"
+          ],
+          "note": "أضف الخلاصة الثانية.",
+          "id": "cue-002"
+        }
+      ],
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "مثال تصميمي؛ ليس نصًا رسميًا."
+      }
+    }
+  ],
+  "checks": [
+    {
+      "rule": "VD-04",
+      "before": "intro/q",
+      "after": "intro/a"
+    },
+    {
+      "rule": "VD-19",
+      "before": "bridge",
+      "after": "doc"
+    },
+    {
+      "rule": "VD-04",
+      "before": "chain/q",
+      "after": "chain/goal"
+    }
+  ]
+}
