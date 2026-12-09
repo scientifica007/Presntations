@@ -1,0 +1,3 @@
+PASS: 41 explicit browser assertions; HTML content loaded directly (file:// blocked by environment); offline; 0 page errors; 0 HTTP requests. Independent compiler check included when baseline present.
+Frozen engine runtime and CSS: byte-identical.
+ICWP-Studio-v0.1.0.html: OK
