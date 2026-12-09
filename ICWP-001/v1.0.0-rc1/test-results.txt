@@ -1,0 +1,4 @@
+1920x1080: PASS | set_content (file URL blocked by administrator) | 168 states forward/back | keyboard smoke | image decode | no overflow | JS errors=0 | HTTP requests=0
+1366x768: PASS | set_content (file URL blocked by administrator) | 168 states forward/back | keyboard smoke | image decode | no overflow | JS errors=0 | HTTP requests=0
+360x760: PASS | set_content (file URL blocked by administrator) | 168 states forward/back | keyboard smoke | image decode | no overflow | JS errors=0 | HTTP requests=0
+Presenter: PASS | current/next, chapter jump, manual control, camera, workshop answer not exposed on audience, blackout, notes isolation, close
