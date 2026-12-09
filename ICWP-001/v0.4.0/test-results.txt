@@ -1,0 +1,4 @@
+1920x1080: PASS | set_content | 39 states forward/back | 2 real pages | markers inside frame | no overflow | JS errors=0 | external requests=0
+1366x768: PASS | set_content | 39 states forward/back | 2 real pages | markers inside frame | no overflow | JS errors=0 | external requests=0
+360x760: PASS | set_content | 39 states forward/back | 2 real pages | markers inside frame | no overflow | JS errors=0 | external requests=0
+Normal motion: PASS | actual camera transform interpolated | extraction animation runs | no automatic advance
