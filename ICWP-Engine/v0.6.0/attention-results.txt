@@ -1,0 +1,21 @@
+test_determinism (__main__.AttentionTest.test_determinism) ... ok
+test_geometry (__main__.AttentionTest.test_geometry) ... ok
+test_missing_factor (__main__.AttentionTest.test_missing_factor) ... ok
+test_modes (__main__.AttentionTest.test_modes) ... ok
+test_path (__main__.AttentionTest.test_path) ... ok
+test_region (__main__.AttentionTest.test_region) ... ok
+test_reset_target (__main__.AttentionTest.test_reset_target) ... ok
+test_reset_without_emphasis (__main__.AttentionTest.test_reset_without_emphasis) ... ok
+test_reverse_path (__main__.AttentionTest.test_reverse_path) ... ok
+test_short_path (__main__.AttentionTest.test_short_path) ... ok
+test_visibility (__main__.AttentionTest.test_visibility) ... ok
+test_wrong_factor (__main__.AttentionTest.test_wrong_factor) ... ok
+test_zoom_multiple (__main__.AttentionTest.test_zoom_multiple) ... ok
+test_zoom_outside (__main__.AttentionTest.test_zoom_outside) ... ok
+test_zoom_overlap (__main__.AttentionTest.test_zoom_overlap) ... ok
+test_zoom_range (__main__.AttentionTest.test_zoom_range) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.041s
+
+OK

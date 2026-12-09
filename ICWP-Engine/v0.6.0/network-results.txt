@@ -1,0 +1,20 @@
+test_bad_mode (__main__.NetworkTest.test_bad_mode) ... ok
+test_bad_target (__main__.NetworkTest.test_bad_target) ... ok
+test_bad_waypoint (__main__.NetworkTest.test_bad_waypoint) ... ok
+test_cycle (__main__.NetworkTest.test_cycle) ... ok
+test_determinism (__main__.NetworkTest.test_determinism) ... ok
+test_duplicate_node (__main__.NetworkTest.test_duplicate_node) ... ok
+test_duplicate_target (__main__.NetworkTest.test_duplicate_target) ... ok
+test_early_emphasis (__main__.NetworkTest.test_early_emphasis) ... ok
+test_emphasis (__main__.NetworkTest.test_emphasis) ... ok
+test_empty_emphasis (__main__.NetworkTest.test_empty_emphasis) ... ok
+test_missing_reason (__main__.NetworkTest.test_missing_reason) ... ok
+test_reveal_and_emphasis (__main__.NetworkTest.test_reveal_and_emphasis) ... ok
+test_route_intersection (__main__.NetworkTest.test_route_intersection) ... ok
+test_sequence (__main__.NetworkTest.test_sequence) ... ok
+test_unknown_endpoint (__main__.NetworkTest.test_unknown_endpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.025s
+
+OK

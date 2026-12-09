@@ -1,0 +1,4 @@
+1920x1080: PASS — all 32 states, forward/reverse, themes, blackout, presenter
+1366x768: PASS — all 32 states, forward/reverse, themes, blackout, presenter
+360x760: PASS — all 32 states, forward/reverse, themes, blackout, presenter
+Assertions passed: 2064

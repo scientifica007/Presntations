@@ -1,0 +1,25 @@
+test_compiles_clean (__main__.OperationTests.test_compiles_clean) ... ok
+test_composition (__main__.OperationTests.test_composition) ... ok
+test_conflict (__main__.OperationTests.test_conflict) ... ok
+test_decomposition (__main__.OperationTests.test_decomposition) ... ok
+test_deterministic (__main__.OperationTests.test_deterministic) ... ok
+test_different_color (__main__.OperationTests.test_different_color) ... ok
+test_different_identity (__main__.OperationTests.test_different_identity) ... ok
+test_duplicate (__main__.OperationTests.test_duplicate) ... ok
+test_duplicate_link (__main__.OperationTests.test_duplicate_link) ... ok
+test_first_shot_link (__main__.OperationTests.test_first_shot_link) ... ok
+test_input_unchanged (__main__.OperationTests.test_input_unchanged) ... ok
+test_invalid_size (__main__.OperationTests.test_invalid_size) ... ok
+test_invisible_link (__main__.OperationTests.test_invisible_link) ... ok
+test_kind (__main__.OperationTests.test_kind) ... ok
+test_missing_link (__main__.OperationTests.test_missing_link) ... ok
+test_one_part (__main__.OperationTests.test_one_part) ... ok
+test_part_count (__main__.OperationTests.test_part_count) ... ok
+test_sequential_composition (__main__.OperationTests.test_sequential_composition) ... ok
+test_spacing (__main__.OperationTests.test_spacing) ... ok
+test_start (__main__.OperationTests.test_start) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.017s
+
+OK

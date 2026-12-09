@@ -1,0 +1,16 @@
+pedagogy 1920x1080: PASS — 18 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+pedagogy 1366x768: PASS — 18 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+pedagogy 360x760: PASS — 18 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+statistics 1920x1080: PASS — 8 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+statistics 1366x768: PASS — 8 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+statistics 360x760: PASS — 8 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+pedagogy-v2 1920x1080: PASS — 18 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+pedagogy-v2 1366x768: PASS — 18 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+pedagogy-v2 360x760: PASS — 18 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+statistics-v2 1920x1080: PASS — 8 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+statistics-v2 1366x768: PASS — 8 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+statistics-v2 360x760: PASS — 8 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+practice-v2 1920x1080: PASS — 9 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+practice-v2 1366x768: PASS — 9 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+practice-v2 360x760: PASS — 9 states forward/back, no auto advancement, JS errors=0, HTTP requests=0
+Assertions passed: 1306
