@@ -1,0 +1,65 @@
+"""E2-A: deterministic expansion of authored cognitive operations into ordinary cues."""
+import copy
+from contract import obj, arr, ident, string, num, need, validate as validate_v2
+
+
+def expand_operation(s,p):
+    op=s.pop('operation');obj(op,p,('kind','whole','parts'),('start','spacing'))
+    kind=op['kind'];need(type(kind) is str and kind in ('decompose','compose'),'OP_KIND',p,'unknown operation')
+    start=op.get('start','sequential');need(type(start) is str and start in ('sequential','all') and (kind=='compose' or start=='sequential'),'OP_START',p,'invalid starting mode')
+    spacing=op.get('spacing',36);num(spacing,12,80,p+'/spacing')
+    def label(x,q):
+        obj(x,q,('id','text'),('color','size'));ident(x['id'],q+'/id');string(x['text'],q+'/text');num(x.get('size',64),20,160,q+'/size');return copy.deepcopy(x)
+    whole=label(op['whole'],p+'/whole');arr(op['parts'],p+'/parts');n=len(op['parts']);need(2<=n<=4,'OP_PARTS',p,'2–4 parts supported')
+    parts=[label(x,p+'/parts/'+str(i)) for i,x in enumerate(op['parts'])];ids=[x['id'] for x in parts];w=whole['id'];need(len(set([w]+ids))==n+1,'DUPLICATE_ID',p,'whole and parts must be distinct')
+    center=[180,320,1240,200];top=[180,95,1240,145];width=(1400-(n-1)*spacing)/n
+    slots=[[round(100+(n-1-i)*(width+spacing),3),410,round(width,3),160] for i in range(n)]
+    grouped=[[round(240+(n-1-i)*(1120/n),3),220,round(1120/n-12,3),140] for i in range(n)]
+    def el(x,b,default):return {**x,'type':'text','box':b,'size':x.get('size',default)}
+    s['elements']=[el(whole,center,100)]+[el(x,b,64) for x,b in zip(parts,slots)]
+    cues=[]
+    def cue(show,note,move=None,reason=None):
+        c={'id':f'cue-{len(cues)+1:03d}','show':show.copy(),'note':note}
+        if move:c.update(move=move,motion_reason=reason)
+        cues.append(c)
+    if kind=='decompose':
+        cue([w],'قدّم المفهوم الكلي قبل تفكيكه.')
+        move={w:{'box':top,'size':max(20,whole.get('size',100)*.72)}}
+        cue([w],'مهّد للانتقال إلى مكونات المفهوم.',move,'إعادة تموضع الكل لإتاحة فضاء التحليل')
+        for i,x in enumerate(parts):cue([w]+ids[:i+1],f"ناقش المكوّن: {x['text']}؛ لا تفترض أن القائمة شاملة.",move,'المحافظة على مرجع التحليل')
+    else:
+        if start=='all':cue(ids,'استحضر المكونات المعروضة سابقًا.')
+        else:
+            for i,x in enumerate(parts):cue(ids[:i+1],f"قدّم المكوّن: {x['text']}.")
+        move={x:{'box':b} for x,b in zip(ids,grouped)}
+        cue(ids,'وضّح كيفية اجتماع المكونات؛ لا تستنتج الكل قبل تبرير العلاقة.',move,'تنظيم المكونات في فضاء مشترك')
+        move={**move,w:{'box':[180,520,1240,200]}}
+        cue(ids+[w],'اكشف المفهوم المركب وناقش العلاقة بين المكونات.',move,'إظهار ناتج التركيب')
+        cue([w],'أبقِ المفهوم المركب وحده بعد انتهاء وظيفة المكونات.',{w:{'box':center}},'التركيز على ناتج التركيب')
+    s['cues']=cues
+
+
+def compile_deck(raw,path):
+    if type(raw) is not dict or raw.get('schema')!=3 or type(raw.get('schema')) is not int:
+        return validate_v2(raw,path)
+    d=copy.deepcopy(raw);d['schema']=2;arr(d.get('shots'),'/shots'); links={}
+    for i,s in enumerate(d['shots']):
+        p=f'/shots/{i}';need(type(s) is dict,'TYPE',p,'expected shot object')
+        if 'continuity' in s:links[i]=s.pop('continuity')
+        if 'operation' in s:
+            need('elements' not in s and 'cues' not in s,'OP_CONFLICT',p,'operation generates elements and cues; do not mix')
+            expand_operation(s,p+'/operation')
+    compiled,warnings=validate_v2(d,path)
+    for i,pairs in links.items():
+        p=f'/shots/{i}/continuity';need(i>0,'CONTINUITY',p,'first shot has no predecessor');arr(pairs,p)
+        a,b=compiled['shots'][i-1:i+1];old={e['id']:e for e in a['elements']};new={e['id']:e for e in b['elements']};seen_a=set();seen_b=set()
+        for j,pair in enumerate(pairs):
+            q=f'{p}/{j}';obj(pair,q,('from','to'));x,y=pair['from'],pair['to'];ident(x,q);ident(y,q)
+            need(x in old and y in new and x not in seen_a and y not in seen_b,'CONTINUITY',q,'unique endpoints in adjacent shots required');seen_a.add(x);seen_b.add(y)
+            need(x in a['cues'][-1]['show'] and y in b['cues'][0]['show'],'CONTINUITY',q,'both boundary elements must be visible')
+            # Limit to identical text identity or identical image asset. Arrow morphing is not supported.
+            def signature(e):return (e['type'],e.get('text'),e.get('data'),e.get('alt'),e.get('color','ink'),e.get('weight',700))
+            need(old[x]['type'] in ('text','image') and signature(old[x])==signature(new[y]),'CONTINUITY',q,'same text/image identity, color and weight required')
+        b['continuity']=pairs
+    compiled['schema']=3
+    return compiled,warnings

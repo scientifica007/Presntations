@@ -1,0 +1,4 @@
+1920x1080: PASS — all 13 states, reverse, continuity identity
+1366x768: PASS — all 13 states, reverse, continuity identity
+360x760: PASS — all 13 states, reverse, continuity identity
+Assertions passed: 549
