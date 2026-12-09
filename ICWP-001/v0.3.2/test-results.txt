@@ -1,0 +1,3 @@
+1920x1080: PASS | set_content fallback | 31 states forward/back | notes, quiet, blackout, reduced motion | no overflow | JS errors=0 | external requests=0
+1366x768: PASS | set_content fallback | 31 states forward/back | notes, quiet, blackout, reduced motion | no overflow | JS errors=0 | external requests=0
+360x760: PASS | set_content fallback | 31 states forward/back | notes, quiet, blackout, reduced motion | no overflow | JS errors=0 | external requests=0
