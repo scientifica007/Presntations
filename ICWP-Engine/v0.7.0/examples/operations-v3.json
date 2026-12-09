@@ -1,0 +1,236 @@
+{
+  "schema": 3,
+  "title": "من الكل إلى الأجزاء ثم العودة إلى الكل",
+  "shots": [
+    {
+      "id": "intro",
+      "title": "المفهوم",
+      "kind": "focus",
+      "context": "alignment",
+      "purpose": "تقديم مفهوم واحد",
+      "source": "مثال مفاهيمي مقترح — العناصر ليست حصرًا لكل أبعاد الاتساق",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "مثال تصميمي ICWP"
+      },
+      "elements": [
+        {
+          "id": "question",
+          "type": "text",
+          "text": "ما الذي يربط الهدف بالنشاط والتقييم؟",
+          "box": [
+            100,
+            135,
+            1400,
+            240
+          ],
+          "size": 74,
+          "color": "ink"
+        },
+        {
+          "id": "concept",
+          "type": "text",
+          "text": "الاتساق البيداغوجي",
+          "box": [
+            180,
+            480,
+            1240,
+            200
+          ],
+          "size": 100,
+          "color": "accent"
+        }
+      ],
+      "cues": [
+        {
+          "id": "c1",
+          "show": [
+            "question"
+          ],
+          "note": "اطرح السؤال وانتظر مقترحات الجمهور."
+        },
+        {
+          "id": "c2",
+          "show": [
+            "question",
+            "concept"
+          ],
+          "note": "أظهر المفهوم، ثم انتقل إلى تحليل بعض عناصره."
+        }
+      ],
+      "before": [
+        [
+          "question",
+          "concept"
+        ]
+      ]
+    },
+    {
+      "id": "decomposition",
+      "title": "التفكيك",
+      "kind": "focus",
+      "context": "alignment",
+      "purpose": "تحليل بعض عناصر الاتساق",
+      "source": "مثال مفاهيمي مقترح — العناصر ليست حصرًا لكل أبعاد الاتساق",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "مثال تصميمي ICWP"
+      },
+      "operation": {
+        "kind": "decompose",
+        "whole": {
+          "id": "whole",
+          "text": "الاتساق البيداغوجي",
+          "color": "accent",
+          "size": 100
+        },
+        "parts": [
+          {
+            "id": "goal",
+            "text": "الهدف",
+            "color": "ink"
+          },
+          {
+            "id": "activity",
+            "text": "النشاط",
+            "color": "ink"
+          },
+          {
+            "id": "evidence",
+            "text": "دليل الأداء",
+            "color": "ink"
+          }
+        ]
+      },
+      "continuity": [
+        {
+          "from": "concept",
+          "to": "whole"
+        }
+      ]
+    },
+    {
+      "id": "composition",
+      "title": "التركيب",
+      "kind": "focus",
+      "context": "alignment",
+      "purpose": "إعادة تنظيم المكونات ثم إظهار الكل",
+      "source": "مثال مفاهيمي مقترح — العناصر ليست حصرًا لكل أبعاد الاتساق",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "مثال تصميمي ICWP"
+      },
+      "operation": {
+        "kind": "compose",
+        "whole": {
+          "id": "whole",
+          "text": "الاتساق البيداغوجي",
+          "color": "accent",
+          "size": 100
+        },
+        "parts": [
+          {
+            "id": "goal",
+            "text": "الهدف",
+            "color": "ink"
+          },
+          {
+            "id": "activity",
+            "text": "النشاط",
+            "color": "ink"
+          },
+          {
+            "id": "evidence",
+            "text": "دليل الأداء",
+            "color": "ink"
+          }
+        ],
+        "start": "all"
+      },
+      "continuity": [
+        {
+          "from": "goal",
+          "to": "goal"
+        },
+        {
+          "from": "activity",
+          "to": "activity"
+        },
+        {
+          "from": "evidence",
+          "to": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "الخلاصة",
+      "kind": "focus",
+      "context": "alignment",
+      "purpose": "إبقاء المفهوم ثم إظهار خلاصته",
+      "source": "مثال مفاهيمي مقترح — العناصر ليست حصرًا لكل أبعاد الاتساق",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "مثال تصميمي ICWP"
+      },
+      "elements": [
+        {
+          "id": "alignment",
+          "type": "text",
+          "text": "الاتساق البيداغوجي",
+          "box": [
+            180,
+            100,
+            1240,
+            180
+          ],
+          "size": 100,
+          "color": "accent"
+        },
+        {
+          "id": "summary",
+          "type": "text",
+          "text": "العلاقة بين العناصر أهم من مجرد اجتماعها",
+          "box": [
+            170,
+            410,
+            1260,
+            180
+          ],
+          "size": 64,
+          "color": "ink"
+        }
+      ],
+      "cues": [
+        {
+          "id": "c1",
+          "show": [
+            "alignment"
+          ],
+          "note": "أعد توجيه الانتباه إلى المفهوم الكلي."
+        },
+        {
+          "id": "c2",
+          "show": [
+            "alignment",
+            "summary"
+          ],
+          "note": "ناقش اتساق الهدف والنشاط والدليل، لا مجرد وجودها."
+        }
+      ],
+      "continuity": [
+        {
+          "from": "whole",
+          "to": "alignment"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "rule": "VD-04",
+      "before": "intro/question",
+      "after": "intro/concept"
+    }
+  ]
+}

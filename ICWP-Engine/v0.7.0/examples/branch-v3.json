@@ -1,0 +1,288 @@
+{
+  "schema": 3,
+  "title": "مسارات الشرح المرنة",
+  "shots": [
+    {
+      "context": "alignment",
+      "purpose": "عرض مسارات شرح مرنة",
+      "source": "مثال مفاهيمي مقترح — لا يمثل برنامجًا رسميًا",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "ICWP — مثال تصميمي"
+      },
+      "id": "question",
+      "title": "نقطة الاختيار",
+      "kind": "focus",
+      "elements": [
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "هل يكفي توافق الهدف والنشاط؟",
+          "box": [
+            120,
+            170,
+            1360,
+            220
+          ],
+          "size": 86,
+          "color": "ink"
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "ماذا عن دليل الأداء؟",
+          "box": [
+            120,
+            440,
+            1360,
+            220
+          ],
+          "size": 64,
+          "color": "accent"
+        }
+      ],
+      "cues": [
+        {
+          "id": "c1",
+          "show": [
+            "t1"
+          ],
+          "note": "اطرح السؤال وناقش الإجابات."
+        },
+        {
+          "id": "c2",
+          "show": [
+            "t1",
+            "t2"
+          ],
+          "note": "اختر المسار المختصر إذا كان المعنى واضحًا، أو التفصيلي إذا احتاج الجمهور إلى تحليل."
+        }
+      ]
+    },
+    {
+      "context": "alignment",
+      "purpose": "عرض مسارات شرح مرنة",
+      "source": "مثال مفاهيمي مقترح — لا يمثل برنامجًا رسميًا",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "ICWP — مثال تصميمي"
+      },
+      "id": "short",
+      "title": "المسار المختصر",
+      "kind": "focus",
+      "elements": [
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "الهدف • النشاط • الدليل",
+          "box": [
+            120,
+            170,
+            1360,
+            220
+          ],
+          "size": 86,
+          "color": "ink"
+        }
+      ],
+      "cues": [
+        {
+          "id": "c1",
+          "show": [
+            "t1"
+          ],
+          "note": "ذكّر بالعناصر الثلاثة دون توسع."
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "title": "المسار التفصيلي",
+      "kind": "focus",
+      "context": "alignment",
+      "purpose": "تحليل بعض عناصر الاتساق",
+      "source": "مثال مفاهيمي مقترح — العناصر ليست حصرًا لكل أبعاد الاتساق",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "مثال تصميمي ICWP"
+      },
+      "operation": {
+        "kind": "decompose",
+        "whole": {
+          "id": "whole",
+          "text": "الاتساق البيداغوجي",
+          "color": "accent",
+          "size": 100
+        },
+        "parts": [
+          {
+            "id": "goal",
+            "text": "الهدف",
+            "color": "ink"
+          },
+          {
+            "id": "activity",
+            "text": "النشاط",
+            "color": "ink"
+          },
+          {
+            "id": "evidence",
+            "text": "دليل الأداء",
+            "color": "ink"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compose",
+      "title": "إعادة التركيب",
+      "kind": "focus",
+      "context": "alignment",
+      "purpose": "إعادة تنظيم المكونات ثم إظهار الكل",
+      "source": "مثال مفاهيمي مقترح — العناصر ليست حصرًا لكل أبعاد الاتساق",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "مثال تصميمي ICWP"
+      },
+      "operation": {
+        "kind": "compose",
+        "whole": {
+          "id": "whole",
+          "text": "الاتساق البيداغوجي",
+          "color": "accent",
+          "size": 100
+        },
+        "parts": [
+          {
+            "id": "goal",
+            "text": "الهدف",
+            "color": "ink"
+          },
+          {
+            "id": "activity",
+            "text": "النشاط",
+            "color": "ink"
+          },
+          {
+            "id": "evidence",
+            "text": "دليل الأداء",
+            "color": "ink"
+          }
+        ],
+        "start": "all"
+      },
+      "continuity": [
+        {
+          "from": "goal",
+          "to": "goal"
+        },
+        {
+          "from": "activity",
+          "to": "activity"
+        },
+        {
+          "from": "evidence",
+          "to": "evidence"
+        }
+      ]
+    },
+    {
+      "context": "alignment",
+      "purpose": "عرض مسارات شرح مرنة",
+      "source": "مثال مفاهيمي مقترح — لا يمثل برنامجًا رسميًا",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "ICWP — مثال تصميمي"
+      },
+      "id": "join",
+      "title": "استئناف المسار المشترك",
+      "kind": "focus",
+      "elements": [
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "هل تدعم الأدلةُ الهدف؟",
+          "box": [
+            120,
+            170,
+            1360,
+            220
+          ],
+          "size": 86,
+          "color": "ink"
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "الاتساق يُفحص ولا يُفترض",
+          "box": [
+            120,
+            440,
+            1360,
+            220
+          ],
+          "size": 64,
+          "color": "accent"
+        }
+      ],
+      "cues": [
+        {
+          "id": "c1",
+          "show": [
+            "t1"
+          ],
+          "note": "استأنف الخطاب المشترك بعد أي مسار."
+        },
+        {
+          "id": "c2",
+          "show": [
+            "t1",
+            "t2"
+          ],
+          "note": "أكد أن توافق العناصر لا يثبت وحده تحقق الاكتساب."
+        },
+        {
+          "id": "confirm",
+          "show": [
+            "t1",
+            "t2"
+          ],
+          "note": "أكد الخلاصة دون كشف جديد.",
+          "emphasis": {
+            "mode": "confirm",
+            "targets": [
+              "t2"
+            ],
+            "reason": "ترسيخ حدود الاستنتاج"
+          }
+        }
+      ]
+    }
+  ],
+  "navigation": {
+    "routes": [
+      {
+        "from": "question",
+        "choices": [
+          {
+            "label": "شرح مختصر",
+            "to": "short"
+          },
+          {
+            "label": "تحليل تفصيلي",
+            "to": "detail"
+          }
+        ]
+      },
+      {
+        "from": "short",
+        "choices": [
+          {
+            "label": "العودة إلى المسار المشترك",
+            "to": "join"
+          }
+        ]
+      }
+    ]
+  }
+}
