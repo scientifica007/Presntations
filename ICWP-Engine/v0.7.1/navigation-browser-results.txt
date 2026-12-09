@@ -1,0 +1,4 @@
+1920x1080: PASS short route, detailed route, reverse history, private choices and direct jump
+1366x768: PASS short route, detailed route, reverse history, private choices and direct jump
+360x760: PASS short route, detailed route, reverse history, private choices and direct jump
+Assertions passed: 343
