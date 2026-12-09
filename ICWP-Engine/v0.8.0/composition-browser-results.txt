@@ -1,0 +1,4 @@
+1920x1080: PASS — all 46 states forward and reverse, presenter and dark
+1366x768: PASS — all 46 states forward and reverse, presenter and dark
+360x760: PASS — all 46 states forward and reverse, presenter and dark
+Assertions passed: 1423

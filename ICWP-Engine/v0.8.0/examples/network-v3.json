@@ -1,0 +1,251 @@
+{
+  "schema": 3,
+  "title": "من العلاقات إلى توجيه الانتباه",
+  "shots": [
+    {
+      "purpose": "تمثيل مسارات مترابطة مع إبراز مقصود",
+      "source": "مثال تصميمي افتراضي؛ العلاقات ليست برهانًا على تحقق الكفاءة",
+      "context": "alignment",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "ICWP — مثال إجرائي"
+      },
+      "id": "intro",
+      "title": "التمهيد",
+      "kind": "focus",
+      "elements": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "كيف نوجّه الانتباه إلى المهم؟",
+          "box": [
+            100,
+            280,
+            1400,
+            280
+          ],
+          "size": 94
+        }
+      ],
+      "cues": [
+        {
+          "id": "c1",
+          "show": [
+            "q"
+          ],
+          "note": "مهّد لإظهار العلاقات ثم إعادة توجيه الانتباه."
+        }
+      ]
+    },
+    {
+      "purpose": "تمثيل مسارات مترابطة مع إبراز مقصود",
+      "source": "مثال تصميمي افتراضي؛ العلاقات ليست برهانًا على تحقق الكفاءة",
+      "context": "alignment",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "ICWP — مثال إجرائي"
+      },
+      "id": "network",
+      "title": "التفرع والتلاقي والإبراز",
+      "kind": "relational",
+      "operation": {
+        "kind": "network",
+        "nodes": [
+          {
+            "id": "goal",
+            "text": "الهدف",
+            "box": [
+              570,
+              60,
+              460,
+              130
+            ],
+            "color": "accent",
+            "size": 82
+          },
+          {
+            "id": "activity",
+            "text": "نشاط المتكون",
+            "box": [
+              1030,
+              345,
+              500,
+              130
+            ],
+            "size": 63
+          },
+          {
+            "id": "criteria",
+            "text": "معايير الأداء",
+            "box": [
+              70,
+              345,
+              500,
+              130
+            ],
+            "size": 63
+          },
+          {
+            "id": "evidence",
+            "text": "فحص دليل الأداء",
+            "box": [
+              570,
+              660,
+              460,
+              130
+            ],
+            "color": "warm",
+            "size": 70
+          }
+        ],
+        "edges": [
+          {
+            "id": "ga",
+            "from": "goal",
+            "to": "activity"
+          },
+          {
+            "id": "gc",
+            "from": "goal",
+            "to": "criteria"
+          },
+          {
+            "id": "ae",
+            "from": "activity",
+            "to": "evidence"
+          },
+          {
+            "id": "ce",
+            "from": "criteria",
+            "to": "evidence"
+          },
+          {
+            "id": "return",
+            "from": "evidence",
+            "to": "goal",
+            "feedback": true,
+            "via": [
+              [
+                800,
+                600
+              ],
+              [
+                800,
+                220
+              ]
+            ],
+            "color": "muted"
+          }
+        ],
+        "emphasis": [
+          {
+            "mode": "focus",
+            "targets": [
+              "goal"
+            ],
+            "reason": "استعادة الهدف بوصفه المرجع"
+          },
+          {
+            "mode": "focus",
+            "targets": [
+              "ga",
+              "gc",
+              "goal"
+            ],
+            "reason": "إبراز التفرع من المرجع"
+          },
+          {
+            "mode": "confirm",
+            "targets": [
+              "activity",
+              "criteria",
+              "ae",
+              "ce",
+              "evidence"
+            ],
+            "reason": "تأكيد التمييز بين النشاط الذي يوفر أدلة والمعايير التي توجه فحصها؛ ليس حكمًا على تحقق الكفاءة"
+          },
+          {
+            "mode": "focus",
+            "targets": [
+              "return"
+            ],
+            "reason": "إبراز العودة إلى المرجع للتحقق"
+          }
+        ]
+      }
+    },
+    {
+      "purpose": "تمثيل مسارات مترابطة مع إبراز مقصود",
+      "source": "مثال تصميمي افتراضي؛ العلاقات ليست برهانًا على تحقق الكفاءة",
+      "context": "alignment",
+      "provenance": {
+        "kind": "proposal",
+        "reference": "ICWP — مثال إجرائي"
+      },
+      "id": "summary",
+      "title": "الخلاصة",
+      "kind": "focus",
+      "elements": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "الإبراز ليس كشفًا جديدًا",
+          "box": [
+            100,
+            260,
+            1400,
+            180
+          ],
+          "size": 86,
+          "color": "accent"
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "بل إعادة توجيه الانتباه",
+          "box": [
+            100,
+            470,
+            1400,
+            180
+          ],
+          "size": 70
+        }
+      ],
+      "cues": [
+        {
+          "id": "c1",
+          "show": [
+            "a"
+          ],
+          "note": "ميّز الكشف والإبراز."
+        },
+        {
+          "id": "c2",
+          "show": [
+            "a",
+            "b"
+          ],
+          "note": "استكمل الخلاصة."
+        },
+        {
+          "id": "c3",
+          "show": [
+            "a",
+            "b"
+          ],
+          "note": "أكّد الخلاصة دون إضافة عناصر.",
+          "emphasis": {
+            "mode": "confirm",
+            "targets": [
+              "a",
+              "b"
+            ],
+            "reason": "ترسيخ الفكرة النهائية"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "schema": 3,
+  "title": "الاتساق في التكوين والتقييم — تركيب العمليات",
+  "composition": {
+    "library": {
+      "analysis-cycle": {
+        "params": [
+          "context",
+          "bridge",
+          "question",
+          "concept",
+          "part1",
+          "part2",
+          "part3",
+          "summary"
+        ],
+        "shots": [
+          {
+            "id": "bridge",
+            "title": "تمهيد",
+            "kind": "bridge",
+            "context": {
+              "$param": "context"
+            },
+            "purpose": "تمهيد للعملية التالية",
+            "source": "تمهيد تصميمي",
+            "provenance": {
+              "kind": "proposal",
+              "reference": "مثال تصميمي ICWP — ليس نصًا رسميًا"
+            },
+            "elements": [
+              {
+                "id": "title",
+                "type": "text",
+                "text": {
+                  "$param": "bridge"
+                },
+                "box": [
+                  100,
+                  300,
+                  1400,
+                  250
+                ],
+                "size": 90,
+                "color": "accent"
+              }
+            ],
+            "cues": [
+              {
+                "id": "c1",
+                "show": [
+                  "title"
+                ],
+                "note": "مهّد للانتقال؛ لا تعرض العملية قبل استعداد الجمهور."
+              }
+            ]
+          },
+          {
+            "id": "intro",
+            "title": "المفهوم",
+            "kind": "focus",
+            "context": {
+              "$param": "context"
+            },
+            "purpose": "تقديم مفهوم واحد",
+            "source": "مثال تحليلي مقترح؛ لا يحصر جميع أبعاد المفهوم.",
+            "provenance": {
+              "kind": "proposal",
+              "reference": "مثال تصميمي ICWP — ليس نصًا رسميًا"
+            },
+            "elements": [
+              {
+                "id": "question",
+                "type": "text",
+                "text": {
+                  "$param": "question"
+                },
+                "box": [
+                  100,
+                  135,
+                  1400,
+                  240
+                ],
+                "size": 74,
+                "color": "ink"
+              },
+              {
+                "id": "concept",
+                "type": "text",
+                "text": {
+                  "$param": "concept"
+                },
+                "box": [
+                  180,
+                  480,
+                  1240,
+                  200
+                ],
+                "size": 82,
+                "color": "accent"
+              }
+            ],
+            "cues": [
+              {
+                "id": "c1",
+                "show": [
+                  "question"
+                ],
+                "note": "اطرح السؤال وانتظر مقترحات الجمهور."
+              },
+              {
+                "id": "c2",
+                "show": [
+                  "question",
+                  "concept"
+                ],
+                "note": "أظهر المفهوم، ثم انتقل إلى تحليل بعض عناصره."
+              }
+            ],
+            "before": [
+              [
+                "question",
+                "concept"
+              ]
+            ]
+          },
+          {
+            "id": "decomposition",
+            "title": "التفكيك",
+            "kind": "focus",
+            "context": {
+              "$param": "context"
+            },
+            "purpose": "تحليل بعض عناصر الاتساق",
+            "source": "مثال تحليلي مقترح؛ لا يحصر جميع أبعاد المفهوم.",
+            "provenance": {
+              "kind": "proposal",
+              "reference": "مثال تصميمي ICWP — ليس نصًا رسميًا"
+            },
+            "operation": {
+              "kind": "decompose",
+              "whole": {
+                "id": "whole",
+                "text": {
+                  "$param": "concept"
+                },
+                "color": "accent",
+                "size": 82
+              },
+              "parts": [
+                {
+                  "id": "goal",
+                  "text": {
+                    "$param": "part1"
+                  },
+                  "color": "ink",
+                  "size": 48
+                },
+                {
+                  "id": "activity",
+                  "text": {
+                    "$param": "part2"
+                  },
+                  "color": "ink",
+                  "size": 48
+                },
+                {
+                  "id": "evidence",
+                  "text": {
+                    "$param": "part3"
+                  },
+                  "color": "ink",
+                  "size": 48
+                }
+              ]
+            },
+            "continuity": [
+              {
+                "from": "concept",
+                "to": "whole"
+              }
+            ],
+            "attention_steps": [
+              {
+                "after": "cue-005",
+                "id": "focus-parts",
+                "note": "أكد ضرورة الربط بين المكونات، لا مجرد جمعها.",
+                "emphasis": {
+                  "mode": "focus",
+                  "targets": [
+                    "goal",
+                    "activity",
+                    "evidence"
+                  ],
+                  "reason": "تركيز الانتباه على عناصر التحليل"
+                }
+              },
+              {
+                "after": "cue-005",
+                "id": "restore-parts",
+                "note": "استعد النظرة الكلية.",
+                "emphasis": {
+                  "mode": "reset",
+                  "targets": [],
+                  "reason": "العودة إلى التصور الكلي"
+                }
+              }
+            ]
+          },
+          {
+            "id": "composition",
+            "title": "التركيب",
+            "kind": "focus",
+            "context": {
+              "$param": "context"
+            },
+            "purpose": "إعادة تنظيم المكونات ثم إظهار الكل",
+            "source": "مثال تحليلي مقترح؛ لا يحصر جميع أبعاد المفهوم.",
+            "provenance": {
+              "kind": "proposal",
+              "reference": "مثال تصميمي ICWP — ليس نصًا رسميًا"
+            },
+            "operation": {
+              "kind": "compose",
+              "whole": {
+                "id": "whole",
+                "text": {
+                  "$param": "concept"
+                },
+                "color": "accent",
+                "size": 82
+              },
+              "parts": [
+                {
+                  "id": "goal",
+                  "text": {
+                    "$param": "part1"
+                  },
+                  "color": "ink",
+                  "size": 48
+                },
+                {
+                  "id": "activity",
+                  "text": {
+                    "$param": "part2"
+                  },
+                  "color": "ink",
+                  "size": 48
+                },
+                {
+                  "id": "evidence",
+                  "text": {
+                    "$param": "part3"
+                  },
+                  "color": "ink",
+                  "size": 48
+                }
+              ],
+              "start": "all"
+            },
+            "continuity": [
+              {
+                "from": "goal",
+                "to": "goal"
+              },
+              {
+                "from": "activity",
+                "to": "activity"
+              },
+              {
+                "from": "evidence",
+                "to": "evidence"
+              }
+            ]
+          },
+          {
+            "id": "conclusion",
+            "title": "الخلاصة",
+            "kind": "focus",
+            "context": {
+              "$param": "context"
+            },
+            "purpose": "إبقاء المفهوم ثم إظهار خلاصته",
+            "source": "مثال تحليلي مقترح؛ لا يحصر جميع أبعاد المفهوم.",
+            "provenance": {
+              "kind": "proposal",
+              "reference": "مثال تصميمي ICWP — ليس نصًا رسميًا"
+            },
+            "elements": [
+              {
+                "id": "alignment",
+                "type": "text",
+                "text": {
+                  "$param": "concept"
+                },
+                "box": [
+                  180,
+                  100,
+                  1240,
+                  180
+                ],
+                "size": 82,
+                "color": "accent"
+              },
+              {
+                "id": "summary",
+                "type": "text",
+                "text": {
+                  "$param": "summary"
+                },
+                "box": [
+                  170,
+                  410,
+                  1260,
+                  180
+                ],
+                "size": 60,
+                "color": "ink"
+              }
+            ],
+            "cues": [
+              {
+                "id": "c1",
+                "show": [
+                  "alignment"
+                ],
+                "note": "أعد توجيه الانتباه إلى المفهوم الكلي."
+              },
+              {
+                "id": "c2",
+                "show": [
+                  "alignment",
+                  "summary"
+                ],
+                "note": "ناقش اتساق الهدف والنشاط والدليل، لا مجرد وجودها."
+              }
+            ],
+            "continuity": [
+              {
+                "from": "whole",
+                "to": "alignment"
+              }
+            ],
+            "attention_steps": [
+              {
+                "after": "c2",
+                "id": "confirm-summary",
+                "note": "عزز الخلاصة دون تقديم فكرة إضافية.",
+                "emphasis": {
+                  "mode": "confirm",
+                  "targets": [
+                    "summary"
+                  ],
+                  "reason": "تأكيد النتيجة"
+                }
+              }
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "rule": "VD-19",
+            "before": "bridge",
+            "after": "intro"
+          },
+          {
+            "rule": "VD-04",
+            "before": "intro/question",
+            "after": "intro/concept"
+          }
+        ]
+      },
+      "comparison": {
+        "params": [],
+        "shots": [
+          {
+            "id": "bridge",
+            "title": "لنقارن",
+            "kind": "bridge",
+            "context": "comparison",
+            "purpose": "تمهيد للعملية التالية",
+            "source": "تمهيد تصميمي",
+            "provenance": {
+              "kind": "proposal",
+              "reference": "مثال تصميمي ICWP — ليس نصًا رسميًا"
+            },
+            "elements": [
+              {
+                "id": "title",
+                "type": "text",
+                "text": "لنقارن",
+                "box": [
+                  100,
+                  300,
+                  1400,
+                  250
+                ],
+                "size": 96,
+                "color": "accent"
+              }
+            ],
+            "cues": [
+              {
+                "id": "c1",
+                "show": [
+                  "title"
+                ],
+                "note": "مهّد للانتقال؛ لا تعرض العملية قبل استعداد الجمهور."
+              }
+            ]
+          },
+          {
+            "id": "compare",
+            "title": "المقارنة",
+            "kind": "focus",
+            "context": "comparison",
+            "purpose": "المقارنة",
+            "source": "مقارنة تحليلية مقترحة، لا تصنيف رسمي",
+            "provenance": {
+              "kind": "proposal",
+              "reference": "مثال تصميمي ICWP — ليس نصًا رسميًا"
+            },
+            "operation": {
+              "kind": "compare",
+              "basis": {
+                "id": "basis",
+                "text": "أساس مشترك: الهدف",
+                "color": "accent",
+                "size": 76
+              },
+              "alternatives": [
+                {
+                  "id": "a",
+                  "text": "اتساق التكوين",
+                  "color": "ink",
+                  "size": 58
+                },
+                {
+                  "id": "b",
+                  "text": "اتساق التقييم",
+                  "color": "ink",
+                  "size": 58
+                }
+              ],
+              "dimensions": [
+                {
+                  "label": {
+                    "id": "dim",
+                    "text": "السؤال المحوري",
+                    "color": "muted"
+                  },
+                  "values": [
+                    {
+                      "id": "v1",
+                      "text": "كيف يحدث الاكتساب؟",
+                      "color": "ink",
+                      "size": 46
+                    },
+                    {
+                      "id": "v2",
+                      "text": "كيف نستدل عليه؟",
+                      "color": "ink",
+                      "size": 46
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "id": "dim2",
+                    "text": "مجال الفحص",
+                    "color": "muted"
+                  },
+                  "values": [
+                    {
+                      "id": "v3",
+                      "text": "أنشطة وفرص تعلم",
+                      "color": "warm",
+                      "size": 46
+                    },
+                    {
+                      "id": "v4",
+                      "text": "أدلة ومعايير",
+                      "color": "accent",
+                      "size": 46
+                    }
+                  ]
+                }
+              ]
+            },
+            "attention_steps": [
+              {
+                "after": "cue-009",
+                "id": "common-focus",
+                "note": "أعد التأكيد على الهدف المشترك.",
+                "emphasis": {
+                  "mode": "focus",
+                  "targets": [
+                    "basis"
+                  ],
+                  "reason": "إبراز أساس المقارنة"
+                }
+              },
+              {
+                "after": "cue-009",
+                "id": "compare-confirm",
+                "note": "أكد الفرق بين مجالي الفحص دون فصلهما عن الهدف.",
+                "emphasis": {
+                  "mode": "confirm",
+                  "targets": [
+                    "v3",
+                    "v4"
+                  ],
+                  "reason": "تأكيد وجه الاختلاف"
+                }
+              }
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "rule": "VD-19",
+            "before": "bridge",
+            "after": "compare"
+          }
+        ]
+      }
+    },
+    "sequence": [
+      {
+        "id": "training",
+        "use": "analysis-cycle",
+        "args": {
+          "context": "training",
+          "bridge": "اتساق التكوين",
+          "question": "ما الذي يجعل التكوين متسقًا؟",
+          "concept": "اتساق التكوين",
+          "part1": "الهدف",
+          "part2": "نشاط المتكون",
+          "part3": "فرص الاكتساب",
+          "summary": "النشاط ينبغي أن يخدم الهدف"
+        }
+      },
+      {
+        "id": "assessment",
+        "use": "analysis-cycle",
+        "args": {
+          "context": "assessment",
+          "bridge": "اتساق التقييم",
+          "question": "ما الذي يجعل التقييم متسقًا؟",
+          "concept": "اتساق التقييم",
+          "part1": "الهدف",
+          "part2": "دليل الأداء",
+          "part3": "معايير الحكم",
+          "summary": "الدليل ينبغي أن يسمح بالحكم على الهدف"
+        }
+      },
+      {
+        "id": "synthesis",
+        "use": "comparison",
+        "args": {}
+      }
+    ]
+  }
+}

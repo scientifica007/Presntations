@@ -1,0 +1,12 @@
+attention-v3 PASS
+cognitive-v3 PASS
+composition-v3 PASS
+network-v3 PASS
+operations-v3 PASS
+pedagogy-v2 PASS
+pedagogy PASS
+practice-v2 PASS
+statistics-v2 PASS
+statistics PASS
+Assertions passed: 760
+Previous HTML files byte-identical: 10

@@ -1,0 +1,304 @@
+{
+  "schema": 3,
+  "title": "المقارنة والتصنيف والتعميم",
+  "shots": [
+    {
+      "id": "intro",
+      "title": "لنقارن",
+      "kind": "bridge",
+      "context": "evidence",
+      "purpose": "تمهيد للعملية التالية",
+      "source": "ICWP E2-B",
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "ICWP E2-B"
+      },
+      "elements": [
+        {
+          "id": "title",
+          "type": "text",
+          "text": "لنقارن",
+          "box": [
+            100,
+            300,
+            1400,
+            250
+          ],
+          "size": 96,
+          "color": "accent"
+        }
+      ],
+      "cues": [
+        {
+          "id": "c1",
+          "show": [
+            "title"
+          ],
+          "note": "مهّد للانتقال؛ لا تعرض العملية قبل استعداد الجمهور."
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "المقارنة",
+      "kind": "focus",
+      "context": "evidence",
+      "purpose": "المقارنة",
+      "source": "أمثلة اصطناعية للتوضيح، لا مرجع رسمي",
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "ICWP E2-B"
+      },
+      "operation": {
+        "kind": "compare",
+        "basis": {
+          "id": "basis",
+          "text": "هدف مشترك: إنجاز قياس",
+          "color": "accent"
+        },
+        "alternatives": [
+          {
+            "id": "a",
+            "text": "سؤال تعريفي",
+            "color": "ink"
+          },
+          {
+            "id": "b",
+            "text": "أداء ملاحظ",
+            "color": "ink"
+          }
+        ],
+        "dimensions": [
+          {
+            "label": {
+              "id": "dim",
+              "text": "ماذا نلاحظ؟",
+              "color": "muted"
+            },
+            "values": [
+              {
+                "id": "v1",
+                "text": "معرفة المفهوم",
+                "color": "ink"
+              },
+              {
+                "id": "v2",
+                "text": "طريقة الإنجاز",
+                "color": "ink"
+              }
+            ]
+          },
+          {
+            "label": {
+              "id": "dim2",
+              "text": "هل يكفي للحكم؟",
+              "color": "muted"
+            },
+            "values": [
+              {
+                "id": "v3",
+                "text": "ليس للأداء وحده",
+                "color": "warm"
+              },
+              {
+                "id": "v4",
+                "text": "بحسب المعايير",
+                "color": "accent"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "classify-intro",
+      "title": "لنصنّف الأدلة",
+      "kind": "bridge",
+      "context": "evidence",
+      "purpose": "تمهيد للعملية التالية",
+      "source": "ICWP E2-B",
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "ICWP E2-B"
+      },
+      "elements": [
+        {
+          "id": "title",
+          "type": "text",
+          "text": "لنصنّف الأدلة",
+          "box": [
+            100,
+            300,
+            1400,
+            250
+          ],
+          "size": 96,
+          "color": "accent"
+        }
+      ],
+      "cues": [
+        {
+          "id": "c1",
+          "show": [
+            "title"
+          ],
+          "note": "مهّد للانتقال؛ لا تعرض العملية قبل استعداد الجمهور."
+        }
+      ]
+    },
+    {
+      "id": "classify",
+      "title": "التصنيف",
+      "kind": "focus",
+      "context": "evidence",
+      "purpose": "التصنيف",
+      "source": "أمثلة اصطناعية للتوضيح، لا مرجع رسمي",
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "ICWP E2-B"
+      },
+      "operation": {
+        "kind": "classify",
+        "criterion": {
+          "id": "criterion",
+          "text": "نوع الدليل",
+          "color": "accent"
+        },
+        "groups": [
+          {
+            "id": "g1",
+            "text": "ناتج",
+            "color": "ink"
+          },
+          {
+            "id": "g2",
+            "text": "عملية",
+            "color": "ink"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "text": "تقرير القياس",
+            "color": "ink",
+            "group": "g1"
+          },
+          {
+            "id": "i2",
+            "text": "طريقة المعايرة",
+            "color": "ink",
+            "group": "g2"
+          },
+          {
+            "id": "i3",
+            "text": "مخطط علائقي",
+            "color": "ink",
+            "group": "g1"
+          },
+          {
+            "id": "i4",
+            "text": "خطوات الإنجاز",
+            "color": "ink",
+            "group": "g2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "generalize-intro",
+      "title": "ما المشترك؟",
+      "kind": "bridge",
+      "context": "evidence",
+      "purpose": "تمهيد للعملية التالية",
+      "source": "ICWP E2-B",
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "ICWP E2-B"
+      },
+      "elements": [
+        {
+          "id": "title",
+          "type": "text",
+          "text": "ما المشترك؟",
+          "box": [
+            100,
+            300,
+            1400,
+            250
+          ],
+          "size": 96,
+          "color": "accent"
+        }
+      ],
+      "cues": [
+        {
+          "id": "c1",
+          "show": [
+            "title"
+          ],
+          "note": "مهّد للانتقال؛ لا تعرض العملية قبل استعداد الجمهور."
+        }
+      ]
+    },
+    {
+      "id": "generalize",
+      "title": "التعميم",
+      "kind": "focus",
+      "context": "evidence",
+      "purpose": "التعميم",
+      "source": "أمثلة اصطناعية للتوضيح، لا مرجع رسمي",
+      "provenance": {
+        "kind": "synthetic",
+        "reference": "ICWP E2-B"
+      },
+      "operation": {
+        "kind": "generalize",
+        "question": {
+          "id": "q",
+          "text": "ما المشترك بين الأمثلة؟",
+          "color": "accent"
+        },
+        "examples": [
+          {
+            "id": "e1",
+            "text": "القياس المخبري",
+            "color": "ink"
+          },
+          {
+            "id": "e2",
+            "text": "تصميم قاعدة بيانات",
+            "color": "ink"
+          },
+          {
+            "id": "e3",
+            "text": "بطاقة منصب عمل",
+            "color": "ink"
+          }
+        ],
+        "shared": [
+          {
+            "id": "s1",
+            "text": "أداء مستهدف",
+            "color": "accent"
+          },
+          {
+            "id": "s2",
+            "text": "شروط",
+            "color": "accent"
+          },
+          {
+            "id": "s3",
+            "text": "معايير",
+            "color": "accent"
+          }
+        ],
+        "conclusion": {
+          "id": "f",
+          "text": "نحلّل الأداء في ضوء مرجعيته",
+          "color": "warm"
+        },
+        "basis_note": "المشترك هنا فرضية تصميمية تستند إلى الأمثلة المختارة فقط؛ ليس استقراءً شاملاً."
+      }
+    }
+  ]
+}
