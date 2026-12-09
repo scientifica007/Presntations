@@ -1,0 +1,21 @@
+test_basis_empty (__main__.CognitiveTests.test_basis_empty) ... ok
+test_basis_required (__main__.CognitiveTests.test_basis_required) ... ok
+test_classify (__main__.CognitiveTests.test_classify) ... ok
+test_clean (__main__.CognitiveTests.test_clean) ... ok
+test_compare (__main__.CognitiveTests.test_compare) ... ok
+test_compare_count (__main__.CognitiveTests.test_compare_count) ... ok
+test_compare_dimensions (__main__.CognitiveTests.test_compare_dimensions) ... ok
+test_compare_values (__main__.CognitiveTests.test_compare_values) ... ok
+test_deterministic (__main__.CognitiveTests.test_deterministic) ... ok
+test_duplicate (__main__.CognitiveTests.test_duplicate) ... ok
+test_generalize (__main__.CognitiveTests.test_generalize) ... ok
+test_group_count (__main__.CognitiveTests.test_group_count) ... ok
+test_overfilled_group (__main__.CognitiveTests.test_overfilled_group) ... ok
+test_shared_count (__main__.CognitiveTests.test_shared_count) ... ok
+test_unchanged (__main__.CognitiveTests.test_unchanged) ... ok
+test_unknown_group (__main__.CognitiveTests.test_unknown_group) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.021s
+
+OK

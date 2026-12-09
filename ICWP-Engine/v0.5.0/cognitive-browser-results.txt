@@ -1,0 +1,2 @@
+
+STATUS: INCOMPLETE — parallel browser run exceeded execution deadline; use compat-smoke-results.txt for limited regression.

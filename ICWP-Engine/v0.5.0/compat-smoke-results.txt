@@ -1,0 +1,8 @@
+cognitive-v3 PASS
+operations-v3 PASS
+pedagogy-v2 PASS
+pedagogy PASS
+practice-v2 PASS
+statistics-v2 PASS
+statistics PASS
+Assertions passed: 410
