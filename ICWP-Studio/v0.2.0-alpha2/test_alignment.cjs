@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict'),G=require('./geometry.js');let n=0;function eq(a,b){assert.deepEqual(a,b);n++}
+const stage=[0,0,1600,900], b=[100,100,300,100], ref=[700,400,400,200];
+eq(G.align(b,stage,'x',0),[0,100,300,100]);eq(G.align(b,stage,'x',1),[650,100,300,100]);eq(G.align(b,stage,'x',2),[1300,100,300,100]);eq(G.align(b,stage,'y',0),[100,0,300,100]);eq(G.align(b,stage,'y',1),[100,400,300,100]);eq(G.align(b,stage,'y',2),[100,800,300,100]);eq(G.align(b,ref,'y',1),[100,450,300,100]);eq(G.align(b,ref,'x',2),[800,100,300,100]);assert.throws(()=>G.align([0,0,1600,100],ref,'x',0));n++;
+eq(G.snap([104,454,300,100],[{id:'ref',box:ref}],8,8),[104,450,300,100]);eq(G.snap([104,454,300,100],[{id:'ref',box:ref}],2,2),[104,454,300,100]);eq(G.snap([646,396,300,100],[{id:'stage',box:stage}],8,8),[650,400,300,100]);eq(G.matches([100,450,300,100],[{id:'ref',box:ref}],'y',0)[0].value,500);eq(b,[100,100,300,100]);console.log(`PASS: ${n} alignment assertions`)

@@ -1,0 +1,8 @@
+GitHub main HEAD verified via connector: 23831d9cb30dbfe431a14230c87112184b60b31a
+Studio archive SHA-256 locally recomputed: 4c5f9affaaa267030390ccbcf77089ee4afd6e9bad98e94551cf9b97bd915279
+Engine archive SHA-256 locally recomputed: 838f7b72582366cc3c79c8d6e3dc44327c32f6afcc7e75bce76864d093dace03
+Studio SHA256SUMS: 15/15 PASS
+Selected source blob hashes from archive matched GitHub fetch: README.md, studio.js, studio-template.html, build_studio.py, test_studio.py, runtime.js, style.css, demo.json (8/8).
+Frozen runtime.js and style.css: cmp PASS against original Engine.
+Rebuilt standalone Studio HTML twice: SHA-256 identical.
+No external repository or archive writes performed.

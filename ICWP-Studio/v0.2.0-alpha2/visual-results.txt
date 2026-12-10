@@ -1,0 +1,1 @@
+PASS: 26 new explicit browser assertions; offline HTML content (file:// blocked by administrator); 0 JS errors; 0 external requests (Studio and exported viewer).
